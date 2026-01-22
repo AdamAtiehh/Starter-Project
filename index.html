@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-sheba</title>
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loader" class="loader" aria-label="Loading">
+  <div class="loader__spinner"></div>
+</div>
+
+
+
+  <!-- NAV -->
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand__dark">E-</span><span class="brand__blue">sheba</span>
+      </a>
+
+      <nav class="menu">
+        <a class="menu__link is-active" href="#">Home</a>
+        <a class="menu__link" href="#">About</a>
+        <a class="menu__link" href="#">Application</a>
+        <a class="menu__link" href="#">History</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--outline" href="#">Log in</a>
+        <a class="btn btn--solid" href="#">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__left">
+      <h1 class="hero__title">
+        Find &amp; Search Your<br>
+        <span class="hero__accent">Favourite</span> Doctor
+      </h1>
+
+      <p class="hero__desc">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+        Sem velit viverra amet faucibus.
+      </p>
+
+      <form class="search" action="#" method="get">
+        <div class="search__group">
+          <i class="fa-regular fa-user search__icon" aria-hidden="true"></i>
+          <select class="search__select" name="doctor" aria-label="Doctor's Name">
+            <option value="" selected>Doctor’s Name</option>
+            <option value="jane">Dr. Jane Cooper</option>
+            <option value="john">Dr. John Smith</option>
+          </select>
+          <i class="fa-solid fa-angle-down search__caret" aria-hidden="true"></i>
+        </div>
+
+        <div class="search__divider" aria-hidden="true"></div>
+
+        <div class="search__group">
+          <i class="fa-solid fa-location-dot search__icon" aria-hidden="true"></i>
+          <select class="search__select" name="location" aria-label="Location">
+            <option value="" selected>Location</option>
+            <option value="beirut">Beirut</option>
+            <option value="saida">Saida</option>
+          </select>
+          <i class="fa-solid fa-angle-down search__caret" aria-hidden="true"></i>
+        </div>
+
+        <button class="search__btn" type="submit" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+<div class="hero__right" aria-hidden="true">
+  <img class="hero__circle" src="assets/image copy.png"></img>
+  <img class="hero__doctor" src="assets/image.png" alt="">
+</div>
+
+
+  <!-- STATS inside hero -->
+  <div class="stats">
+  <div class="container stats__grid">
+
+    <div class="stat">
+      <div class="stat__value" data-target="24" data-suffix="/7">0</div>
+      <div class="stat__label">Online Support</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat__value" data-target="100" data-suffix="+">0</div>
+      <div class="stat__label">Doctors</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat__value" data-target="1" data-suffix="M+">0</div>
+      <div class="stat__label">Active Patients</div>
+    </div>
+
+  </div>
+</div>
+
+</section>
+
+
+<!-- Specialists -->
+<section class="specialists">
+  <div class="container">
+    <h2 class="section-title">Our Consulting Specialists</h2>
+
+    <div class="specialists__grid">
+      <article class="spec-card">
+        <div class="spec-card__icon">
+          <i class="fa-solid fa-virus"></i>
+        </div>
+        <h3 class="spec-card__title">Covid-19 Test</h3>
+        <p class="spec-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sem velit viverra amet faucibus.
+        </p>
+      </article>
+
+      <article class="spec-card spec-card--active">
+        <div class="spec-card__icon">
+          <i class="fa-solid fa-lungs"></i>
+        </div>
+        <h3 class="spec-card__title">Heart Lungs</h3>
+        <p class="spec-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sem velit viverra amet faucibus.
+        </p>
+      </article>
+
+      <article class="spec-card">
+        <div class="spec-card__icon">
+          <i class="fa-solid fa-capsules"></i>
+        </div>
+        <h3 class="spec-card__title">Suppliment</h3>
+        <p class="spec-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sem velit viverra amet faucibus.
+        </p>
+      </article>
+
+      <article class="spec-card">
+        <div class="spec-card__icon">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <h3 class="spec-card__title">Mental Health</h3>
+        <p class="spec-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sem velit viverra amet faucibus.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why">
+  <div class="container why__grid">
+    <div class="why__media">
+      <!-- Replace with your image path -->
+      <img src="assets/image copy 2.png" alt="Medical team" class="why__img">
+    </div>
+
+    <div class="why__content">
+      <h2 class="why__title">Why You Choose Us?</h2>
+
+      <ul class="why__list">
+        <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+      </ul>
+
+      <a href="#" class="why__link">
+        <span>Learn More</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container testimonials__grid">
+
+    <!-- LEFT -->
+    <div class="testimonials__left">
+      <h2 class="testimonials__title">
+        What <span class="t-accent">Our Member’s</span><br>
+        Saying About Us
+      </h2>
+
+      <p class="testimonials__desc">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+        Sem velit viverra amet faucibus.
+      </p>
+
+      <div class="testimonials__reviews">
+        <div class="avatars" aria-hidden="true">
+          <img class="avatar" src="assets/a.png" alt="">
+          <img class="avatar" src="assets/b.png" alt="">
+          <img class="avatar" src="assets/c.png" alt="">
+          <img class="avatar" src="assets/d.png" alt="">
+          <img class="avatar" src="assets/e.png" alt="">
+          <img class="avatar" src="assets/f.png" alt="">
+        </div>
+
+        <div class="reviews-count">
+          <strong>100+</strong> Reviews
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="testimonials__card">
+      <div class="t-card__top">
+        <div class="t-user">
+          <img class="t-user__pic" src="assets/g.png" alt="">
+          <div class="t-user__meta">
+            <div class="t-user__name">Jane Cooper</div>
+            <div class="t-user__date">12/4/17</div>
+          </div>
+        </div>
+
+        <div class="t-stars" aria-label="5 star rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+
+      <p class="t-card__text">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sem velit
+        viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Sem velit viverra amet faucibus.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Future / Quality Health -->
+<section class="future">
+  <div class="container future__grid">
+    <div class="future__left">
+      <h2 class="future__title">
+        The Future<br>
+        of <span class="future__accent">Quality Health</span>
+      </h2>
+
+      <p class="future__desc">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nec risus feugiat lectus risus sed ullamcorper.
+        Auctor semper fermentum volutpat integer vel. In rhoncus elementum nunc, malesuada mi sed. Nibh est sit
+        lobortis id semper.
+      </p>
+
+      <p class="future__desc">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nec risus feugiat lectus risus sed ullamcorper.
+        Auctor semper fermentum volutpat integer vel. In rhoncus elementum nunc, malesuada mi sed. Nibh est sit
+        lobortis id semper.
+      </p>
+
+      <p class="future__desc">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nec risus feugiat lectus risus sed ullamcorper.
+        Nibh est sit lobortis id semper.
+      </p>
+
+      <a href="#" class="future__link">
+        Learn More <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="future__right">
+      <img class="future__img" src="assets/doctor.png" alt="Doctor consulting patient">
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter__box">
+      <h2 class="newsletter__title">Subscribe To Our Newsletter</h2>
+
+      <form class="newsletter__form" action="#" method="post">
+        <input class="newsletter__input" type="email" placeholder="Enter your email" required>
+        <button class="newsletter__btn" type="submit" aria-label="Subscribe">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <!-- Left: brand + text + social -->
+    <div class="footer__col">
+      <a class="footer__brand" href="#">
+        <span class="footer__brand-dark">E-</span><span class="footer__brand-blue">sheba</span>
+      </a>
+
+      <p class="footer__text">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nec risus feugiat lectus risus sed
+        ullamcorper. Auctor semper fermentum volutpat integer vel.
+      </p>
+
+      <div class="footer__social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Middle: links -->
+    <div class="footer__col">
+      <h3 class="footer__title">Useful Links</h3>
+      <ul class="footer__links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">Our Team</a></li>
+      </ul>
+    </div>
+
+    <!-- Right: address map -->
+    <div class="footer__col">
+      <h3 class="footer__title">Address</h3>
+
+      <div class="footer__map">
+        <!-- replace with your map image path -->
+        <img class="map" src="assets/map.png" alt="Map">
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <div class="footer__line" aria-hidden="true"></div>
+    <div class="footer__copy">© 2026 All Right Reserved</div>
+  </div>
+</footer>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
